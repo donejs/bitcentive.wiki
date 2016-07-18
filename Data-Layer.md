@@ -45,7 +45,8 @@
   contributions: [{
     osProjectId: "123123sdfasdf",
     points: 13,
-    contributor: "xcvbxcvbxdfasdf"
+    contributor: "xcvbxcvbxdfasdf",
+    contribution: "I did https://github.com/canjs/canjs/issues/2437"
   }]
 }
 ```
