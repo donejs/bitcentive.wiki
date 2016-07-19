@@ -36,7 +36,7 @@ __Response:__
 }
 ```
 
-## PUT /api/os_projects
+## PUT /api/os_projects/{_id}
 
 ```js
 {
