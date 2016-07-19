@@ -33,8 +33,8 @@
   date: 124234211310000,
   clientProjects: [{
     clientProjectId: "123131321",
-    openSourceProjects: [{
-      openSourceProjectId: "23i1yoi31h31hn2"
+    osProjects: [{
+      osProjectId: "23i1yoi31h31hn2"
     }]
   }],
   osProjects: [{
