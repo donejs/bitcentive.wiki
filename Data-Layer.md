@@ -31,19 +31,19 @@
 ```js
 {
   date: 124234211310000,
-  clientProjects: [{
-    clientProjectId: "123131321",
-    osProjects: [{
-      osProjectId: "23i1yoi31h31hn2"
-    }],
-    hours: 100
-  }],
-  osProjects: [{
+  monthlyOSProjects: [{
     osProjectId: "123123sdfasdf",
     significance: 80,
     commissioned: true
   }],
-  contributions: [{
+  monthlyClientProjects: [{
+    clientProjectId: "123131321",
+    monthlyClientProjectsOsProjects: [{
+      osProjectId: "23i1yoi31h31hn2"
+    }],
+    hours: 100
+  }],
+  monthlyContributions: [{
     osProjectId: "123123sdfasdf",
     points: 13,
     contributor: "xcvbxcvbxdfasdf",
