@@ -12,6 +12,7 @@ __Params:__
 
 __Response:__
 
+```js
 {
   "total": 1,
   "limit": 25,
@@ -26,6 +27,7 @@ __Response:__
     }
   ]
 }
+```
 
 ## POST /api/os_projects
 
