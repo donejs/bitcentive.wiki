@@ -35,7 +35,8 @@
     clientProjectId: "123131321",
     osProjects: [{
       osProjectId: "23i1yoi31h31hn2"
-    }]
+    }],
+    hours: 100
   }],
   osProjects: [{
     osProjectId: "123123sdfasdf",
