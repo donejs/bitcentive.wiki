@@ -36,7 +36,7 @@ __Response:__
 }
 ```
 
-## PUT /api/users
+## PUT /api/users/{_id}
 
 ```js
 {
