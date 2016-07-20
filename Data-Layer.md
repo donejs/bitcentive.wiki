@@ -38,7 +38,7 @@
   }],
   monthlyClientProjects: [{
     clientProjectId: "123131321",
-    monthlyClientProjectsOsProjects: [{
+    monthlyClientProjectsOSProjects: [{
       osProjectId: "23i1yoi31h31hn2"
     }],
     hours: 100
