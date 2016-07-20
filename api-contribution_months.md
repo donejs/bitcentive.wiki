@@ -17,18 +17,18 @@ __Response:__
   data: [{
     _id: "abc",
     date: 124234211310000,
-    clientProjects: [{
+    monthlyClientProjects: [{
       clientProjectId: "123131321",
-      openSourceProjects: [{
-        openSourceProjectId: "23i1yoi31h31hn2"
+      monthlyClientProjectsOSProjects: [{
+        osProjectId: "23i1yoi31h31hn2"
       }]
     }],
-    osProjects: [{
+    monthlyOSProjects: [{
       osProjectId: "123123sdfasdf",
       significance: 80,
       commissioned: true
     }],
-    contributions: [{
+    monthlyContributions: [{
       osProjectId: "123123sdfasdf",
       points: 13,
       contributor: "xcvbxcvbxdfasdf",
@@ -48,18 +48,18 @@ __Response:__
 ```js
   {
     date: 124234211310000,
-    clientProjects: [{
+    monthlyClientProjects: [{
       clientProjectId: "123131321",
-      openSourceProjects: [{
-        openSourceProjectId: "23i1yoi31h31hn2"
+      monthlyClientProjectsOSProjects: [{
+        osProjectId: "23i1yoi31h31hn2"
       }]
     }],
-    osProjects: [{
+    monthlyOSProjects: [{
       osProjectId: "123123sdfasdf",
       significance: 80,
       commissioned: true
     }],
-    contributions: [{
+    monthlyContributions: [{
       osProjectId: "123123sdfasdf",
       points: 13,
       contributor: "xcvbxcvbxdfasdf",
@@ -74,18 +74,18 @@ __Response:__
 ```js
   {
     date: 124234211310000,
-    clientProjects: [{
+    monthlyClientProjects: [{
       clientProjectId: "123131321",
-      openSourceProjects: [{
-        openSourceProjectId: "23i1yoi31h31hn2"
+      monthlyClientProjectsOSProjects: [{
+        osProjectId: "23i1yoi31h31hn2"
       }]
     }],
-    osProjects: [{
+    monthlyOSProjects: [{
       osProjectId: "123123sdfasdf",
       significance: 80,
       commissioned: true
     }],
-    contributions: [{
+    monthlyContributions: [{
       osProjectId: "123123sdfasdf",
       points: 13,
       contributor: "xcvbxcvbxdfasdf",
