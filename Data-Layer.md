@@ -32,19 +32,19 @@
 {
   date: 124234211310000,
   monthlyOSProjects: [{
-    osProjectId: "123123sdfasdf",
+    osProjectRef: "123123sdfasdf",
     significance: 80,
     commissioned: true
   }],
   monthlyClientProjects: [{
-    clientProjectId: "123131321",
+    clientProjectRef: "123131321",
     monthlyClientProjectsOSProjects: [{
-      osProjectId: "23i1yoi31h31hn2"
+      osProjectRef: "23i1yoi31h31hn2"
     }],
     hours: 100
   }],
   monthlyContributions: [{
-    osProjectId: "123123sdfasdf",
+    osProjectRef: "123123sdfasdf",
     points: 13,
     contributor: "xcvbxcvbxdfasdf",
     contribution: "I did https://github.com/canjs/canjs/issues/2437"
