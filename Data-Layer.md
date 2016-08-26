@@ -2,8 +2,8 @@
 
 ```
 {
-  name: "Levi's",
-  _id: "lklkj1jh12hj212"
+	"_id": "57bc79ccb6a4d67111f62705",
+	"name": "Lowe's"
 }
 ```
 
@@ -11,8 +11,8 @@
 
 ```
 {
-  name: "CanJS",
-  _id: "lka;ljewpoij ew;ilajsfd;l"
+	"_id": "57bc79e3b6a4d67111f6270b",
+	"name": "Feathers"
 }
 ```
 
@@ -20,8 +20,10 @@
 
 ```
 {
-  name: "Justin",
-  email: "justin@bitovi.com"
+	"_id": "57be04cbde5451d4b88e4cf1",
+	"active": true,
+	"email": "kyle@bitovi.com",
+	"name": "Kyle Gifford"
 }
 ```
 
@@ -78,5 +80,16 @@
 		"commissioned": false
 	}],
 	"date": "2016-08-01T05:00:00.000Z"
+}
+```
+
+## auth
+```js
+{
+	"token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJfaWQiOiI1N2MwNTU1YjI0NGU5MDA5MGU3ZTU0MTciLCJpYXQiOjE0NzIyMjM1ODEsImV4cCI6MTQ3MjMwOTk4MSwiaXNzIjoiZmVhdGhlcnMifQ.Zb5VDkovlfcwlG23JNH0AgJ27vlUs6iAOtx0Gb-MHE0",
+	"data": {
+		"_id": "57c0555b244e90090e7e5417",
+		"email": "kyle@bitovi.com"
+	}
 }
 ```
