@@ -44,23 +44,17 @@
 		"_id": "57c0568a244e90090e7e541a",
 		"hours": 100,
 		"clientProjectRef": "57bc79ccb6a4d67111f62705",
-		"monthlyClientProjectsOSProjects": [{
-			"_id": "57c05697244e90090e7e541c",
-			"osProjectRef": "57bc79deb6a4d67111f62709"
-		}, {
-			"_id": "57c05698244e90090e7e541d",
-			"osProjectRef": "57bc7a17b6a4d67111f6270d"
+		"monthlyClientProjectsOSProjects": [
+                  "57bc79deb6a4d67111f62709",
+                  "57bc7a17b6a4d67111f6270d"
 		}]
 	}, {
 		"_id": "57c05690244e90090e7e541b",
 		"hours": 50,
 		"clientProjectRef": "57bc79d4b6a4d67111f62707",
-		"monthlyClientProjectsOSProjects": [{
-			"_id": "57c0569b244e90090e7e541e",
-			"osProjectRef": "57bc79deb6a4d67111f62709"
-		}, {
-			"_id": "57c056ab244e90090e7e541f",
-			"osProjectRef": "57bc79e3b6a4d67111f6270b"
+		"monthlyClientProjectsOSProjects": [
+                  "57bc79deb6a4d67111f62709",
+                  "57bc79e3b6a4d67111f6270b"
 		}]
 	}],
 	"monthlyOSProjects": [{
