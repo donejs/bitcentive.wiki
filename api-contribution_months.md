@@ -19,9 +19,9 @@ __Response:__
     date: 124234211310000,
     monthlyClientProjects: [{
       clientProjectId: "123131321",
-      monthlyClientProjectsOSProjects: [{
-        osProjectId: "23i1yoi31h31hn2"
-      }]
+      monthlyClientProjectsOSProjects: [
+        "23i1yoi31h31hn2"
+      ]
     }],
     monthlyOSProjects: [{
       osProjectId: "123123sdfasdf",
@@ -50,9 +50,9 @@ __Response:__
     date: 124234211310000,
     monthlyClientProjects: [{
       clientProjectId: "123131321",
-      monthlyClientProjectsOSProjects: [{
-        osProjectId: "23i1yoi31h31hn2"
-      }]
+      monthlyClientProjectsOSProjects: [
+        "23i1yoi31h31hn2"
+      ]
     }],
     monthlyOSProjects: [{
       osProjectId: "123123sdfasdf",
@@ -76,9 +76,9 @@ __Response:__
     date: 124234211310000,
     monthlyClientProjects: [{
       clientProjectId: "123131321",
-      monthlyClientProjectsOSProjects: [{
-        osProjectId: "23i1yoi31h31hn2"
-      }]
+      monthlyClientProjectsOSProjects: [
+        "23i1yoi31h31hn2"
+      ]
     }],
     monthlyOSProjects: [{
       osProjectId: "123123sdfasdf",
