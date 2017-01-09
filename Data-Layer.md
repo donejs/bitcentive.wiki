@@ -73,7 +73,9 @@
 		"significance": 0,
 		"commissioned": false
 	}],
-	"date": "2016-08-01T05:00:00.000Z"
+	"date": "2016-08-01T05:00:00.000Z",
+        "startRange" : 2,
+        "endRange" : 4
 }
 ```
 
