@@ -28,6 +28,9 @@ __Response:__
       significance: 80,
       commissioned: true
     }],
+    monthlyContributors: [{
+        contributor: "xcvbxcvbxdfasdf"
+    }],
     monthlyContributions: [{
       osProjectId: "123123sdfasdf",
       points: 13,
