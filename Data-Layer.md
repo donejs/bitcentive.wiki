@@ -40,6 +40,10 @@
 		"contributorRef": "57be04cbde5451d4b88e4cf1",
 		"_id": "57c056bf244e90090e7e5420"
 	}],
+	"monthlyContributors": [{
+		"contributorRef": "57be04cbde5451d4b88e4cf1",
+		"_id": "5940459b9cb5bb0c6f7c251a"
+	}],
 	"monthlyClientProjects": [{
 		"_id": "57c0568a244e90090e7e541a",
 		"hours": 100,
